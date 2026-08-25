@@ -1,0 +1,7 @@
+# AT command expect=answer rules (first match wins, file order).
+# Blank lines and lines starting with '#' are ignored.
+AT=OK
+ATE[1,0]=OK
+ATI=Model: NDM Test Modem; Revision: 1.0; Manufacturer: Example Corp
+AT+COPS=+COPS: 0,"ExampleNet",7
+AT+CPIN=+CPIN: READY
